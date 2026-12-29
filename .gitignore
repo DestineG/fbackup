@@ -1,0 +1,9 @@
+/build/
+/fbackup
+/fbackup.exe
+*.test
+*.out
+.env
+credentials*.json
+client_secret*.json
+bindings*.json
